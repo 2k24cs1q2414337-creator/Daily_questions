@@ -100,6 +100,7 @@
 | [0678-valid-parenthesis-string](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -151,6 +152,7 @@
 | [0268-missing-number](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2747-count-zero-request-servers](https://github.com/2k24cs1q2414337-creator/Daily_questions/tree/master/2747-count-zero-request-servers) |
 ## Enumeration
 |  |
